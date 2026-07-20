@@ -30,3 +30,22 @@
 ```bash
 git clone https://github.com/[shent9973]/supply-chain-system.git
 cd supply-chain-system
+### 3. 安装依赖
+bash
+pip install -r requirements.txt
+### 4. 启动应用
+bash
+streamlit run app.py
+浏览器将自动打开 http://localhost:8501，即可开始使用。
+
+### 🗂️ 项目结构
+text
+├── app.py                # 主程序
+├── data/                 # 数据存储目录 (CSV文件)
+├── requirements.txt      # Python 依赖包列表
+├── 模板.xlsx             # Excel 数据导入模板
+└── README.md             # 项目说明文档
+### 👤 关于作者
+一个热爱供应链管理与数据分析的开发者。欢迎交流！
+
+如果这个项目对你有帮助，欢迎点个 ⭐Star 支持一下！
