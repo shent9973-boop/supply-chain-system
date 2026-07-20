@@ -1,0 +1,4 @@
+order_id,material_id,supplier_id,quantity,unit_price,total_price,order_date,status
+1,101,1,1000,0.85,850,2026-07-18,已发货
+2,103,3,400,2.1,840,2026-07-18,待审核
+3,104,3,200,5.8,1160,2026-07-19,已批准
